@@ -1,0 +1,1 @@
+Welcome to Beth Learns to Code! I'm learning to code for my English culminating, so I also have a blog documenting my progress. Check it out! https://bethlearnstocode.blogspot.com/ 
